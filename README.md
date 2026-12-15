@@ -17,6 +17,7 @@ Analizler; hata metrikleri (MAE), çalışma süreleri ve veri setindeki seyrekl
 
 ## 🛠️ Kullanılan Teknolojiler
 - **Dil:** Python 3.10+
+- **Veri seti:** MovieLens 100K (943 kullanıcı, 1682 film)
 - **Veri İşleme:** NumPy, Pandas
 - **Görselleştirme:** Matplotlib
 - **Ortam:** Google Colab / T4 GPU
@@ -31,4 +32,11 @@ Projeyi yerelinizde çalıştırmak için:
 
 1. Depoyu klonlayın:
    ```bash
-   https://github.com/elifnuroksuzz/Collaborative-Filtering-Analysis.git
+   git clone https://github.com/elifnuroksuzz/Collaborative-Filtering-Analysis.git
+   cd Collaborative-Filtering-Analysis
+   ```
+2. Gerekli kütüphaneleri yükleyin:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. `Collaborative-Filtering-Analysis.ipynb` dosyasını Jupyter ya da Google Colab'da açıp çalıştırın. Notebook, [MovieLens 100K](https://grouplens.org/datasets/movielens/100k/) veri setini GroupLens'ten kendisi indirir.
